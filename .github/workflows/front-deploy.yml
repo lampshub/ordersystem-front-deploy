@@ -3,10 +3,10 @@ name: deploy to s3, cloudfront
 on:
     push:
         branches:
-            - main
+            - main      #동작시 main브랜치에 push 
 jobs:
     build-and-deploy:
-        runs-on: ubuntu-latest
+        runs-on: ubuntu-latest    #가상pc의 운영체제
         steps:
             # uses: 재사용이 가능한 사전에 만들어진 작업절차
             - uses: actions/checkout@v2   #ubuntu에서 github을 체크아웃하겠다
